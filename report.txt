@@ -1,0 +1,15 @@
+Student Summary Report
+========================================
+
+Total number of students: 2
+
+Students by Department:
+- Computer Science: 1
+- Bioinformatics: 1
+
+Highest Scoring Student:
+Name: Ahmed
+Roll Number: 103
+Marks: 95.0
+
+Report generated on: 2026-07-22 08:10:22

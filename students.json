@@ -1,0 +1,16 @@
+[
+    {
+        "roll_number": "102",
+        "name": "Sara",
+        "age": 22,
+        "department": "Computer Science",
+        "marks": 91.0
+    },
+    {
+        "roll_number": "103",
+        "name": "Ahmed",
+        "age": 19,
+        "department": "Bioinformatics",
+        "marks": 95.0
+    }
+]
